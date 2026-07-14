@@ -1,0 +1,25 @@
+{
+  "extensionName": {
+    "message": "選択タブをコピー"
+  },
+  "extensionDescription": {
+    "message": "選択したタブの URL を Markdown リンクとしてコピーします。"
+  },
+  "actionDefault": {
+    "message": "選択したタブを Markdown でコピー"
+  },
+  "menuCopySelectedTabs": {
+    "message": "選択したタブを Markdown でコピー"
+  },
+  "copySuccess": {
+    "message": "$COUNT$ 件のタブをコピーしました",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailure": {
+    "message": "タブのコピーに失敗しました"
+  }
+}

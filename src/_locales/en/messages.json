@@ -1,0 +1,25 @@
+{
+  "extensionName": {
+    "message": "Copy Selected Tabs"
+  },
+  "extensionDescription": {
+    "message": "Copy selected tab URLs as Markdown links."
+  },
+  "actionDefault": {
+    "message": "Copy selected tabs as Markdown"
+  },
+  "menuCopySelectedTabs": {
+    "message": "Copy selected tabs as Markdown"
+  },
+  "copySuccess": {
+    "message": "$COUNT$ tab link(s) copied",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "copyFailure": {
+    "message": "Could not copy tab links"
+  }
+}
